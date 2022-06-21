@@ -1,1 +1,1 @@
-Usages
+[Usages](https://github.com/pjessesco/peanut/wiki/Usage)
